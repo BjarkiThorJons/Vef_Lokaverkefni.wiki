@@ -6,6 +6,6 @@ Atli gerði vörur, taka gögn af database og birta þær og vef.
 
 
 
-Næstu skrefin væru að geyma vörur fyrir þá sem eru skráðir inn og bæta útlit.
+Næstu skrefin væru að geyma vörur fyrir þá sem eru skráðir inn, hafa hópana sem dynamic routing og bæta útlit.
 
 # 
