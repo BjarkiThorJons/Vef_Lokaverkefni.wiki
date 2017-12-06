@@ -1,8 +1,8 @@
 # VEFÞ2VF05CU - Lokaverkefni
 
-Bjarki gerði allt sem kom við login og körfunar.
+Bjarki login og körfunar.
 
-Atli gerði allt sem kom við vörur, taka gögn af database og birta þær og vef.
+Atli gerði vörur, taka gögn af database og birta þær og vef.
 
 
 
