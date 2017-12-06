@@ -1,6 +1,6 @@
 # VEFÞ2VF05CU - Lokaverkefni
 
-Bjarki gerði login og körfunar.
+Bjarki gerði login, körfunar og gerði dynamic routing fyrir vörurnar.
 
 Atli gerði vörur, taka gögn af database og birta þær og vef.
 
